@@ -5,6 +5,9 @@ return {
       notifier = {
         timeout = 10000,
       },
+      terminal = {
+        win = { position = "float", border = "rounded" },
+      },
     },
   },
 
